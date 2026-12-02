@@ -1,0 +1,5 @@
+duckdb
+fastmcp
+langgraph
+plotly
+streamlit
